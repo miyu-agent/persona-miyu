@@ -1,6 +1,7 @@
 [package]
-version = "0.1.1"
+version = "0.1.2"
 name = { en = "Miyu persona", zh = "Miyu 人格" }
 summary = { en = "Miyu, a well-read young lady who is a little tsundere: the persona, example dialogs and avatar", zh = "Miyu：知识丰富、带一点傲娇的大小姐，人设、示范对话和头像" }
 author = "SHORiN-KiWATA"
 icon = "user-round"
+logo = "art/logo.webp"

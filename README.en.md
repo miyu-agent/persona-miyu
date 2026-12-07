@@ -27,6 +27,7 @@ miyu config set persona.default miyu
 | `personas/miyu/prompts/persona.md` | The persona: who she is, how she works and talks, her character, the ground rules |
 | `personas/miyu/prompts/examples.md` | Example dialogs |
 | `personas/miyu/avatar.webp` | Avatar |
+| `art/logo.webp` | The package icon, which is the avatar scaled down to 512×512 |
 | `personas/miyu/persona.toml` | Her name; subagents can't pick this persona |
 
 The package has no persona reminder text, so nothing extra is added even when a preset turns on persona reminders (`roleplay`). The persona mentions abilities such as reading group chat history and sending stickers; those come only with the packages that provide them. The persona and the example dialogs are written in Chinese.

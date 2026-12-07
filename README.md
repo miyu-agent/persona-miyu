@@ -27,6 +27,7 @@ miyu config set persona.default miyu
 | `personas/miyu/prompts/persona.md` | 人设：她是谁、做事和说话的方式、性格、基本规则 |
 | `personas/miyu/prompts/examples.md` | 示范对话 |
 | `personas/miyu/avatar.webp` | 头像 |
+| `art/logo.webp` | 软件包的图标，是头像缩小到 512×512 的版本 |
 | `personas/miyu/persona.toml` | 名字；子代理不能选这个人格 |
 
 这个包不带人设提醒短语，所以即使预设打开了「人设遵循提醒」，也不会额外提醒。人设里提到的群聊记录、表情包这类能力，需要装了对应的软件包才会有。
